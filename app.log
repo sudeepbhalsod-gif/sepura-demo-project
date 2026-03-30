@@ -1,0 +1,14 @@
+2026-03-30 09:51:33,638 - INFO - greet_user called with name=Chris
+2026-03-30 09:51:33,639 - INFO - add_numbers called with 5 and 3
+2026-03-30 09:51:33,639 - INFO - is_even called with number=10
+2026-03-30 10:05:56,635 - INFO - greet_user called with name=Chris
+2026-03-30 10:05:56,635 - INFO - add_numbers called with 5 and 3
+2026-03-30 10:05:56,635 - INFO - is_even called with number=10
+2026-03-30 10:06:43,882 - INFO - greet_user called with name=Chris
+2026-03-30 10:06:43,882 - INFO - add_numbers called with hello and 5
+2026-03-30 10:06:43,882 - ERROR - Error in add_numbers: can only concatenate str (not "int") to str
+2026-03-30 10:50:43,544 - INFO - greet_user called with name=Chris
+2026-03-30 10:50:55,545 - INFO - greet_user called with name=Chris
+2026-03-30 10:52:09,871 - INFO - greet_user called with name=Chris
+2026-03-30 10:52:09,872 - INFO - add_numbers called with 5 and 3
+2026-03-30 10:52:09,872 - INFO - is_even called with number=10
